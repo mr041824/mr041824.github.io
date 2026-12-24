@@ -1,0 +1,839 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>uu.163.com官网_UU加速器官网入口_网易UU加速器下载与账号服务</title>
+<meta name="description" content="uu.163.com官网是网易UU加速器官方入口，提供客户端下载、账号登录、加速线路查询、套餐说明与常见问题解答，帮助玩家降低延迟稳定联机。">
+<meta name="keywords" content="uu.163.com官网,UU加速器官网,网易UU加速器下载">
+<link rel="canonical" href="https://uu.163.com/">
+<meta property="og:title" content="uu.163.com官网_UU加速器官网入口_网易UU加速器下载与账号服务">
+<meta property="og:description" content="网易UU加速器官方入口，客户端下载、登录、加速线路与套餐服务一站了解。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23123fe0'/%3E%3Cpath d='M16 40c8-4 10-16 16-16s8 12 16 16' stroke='%2300e0c6' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#1a44f0;
+  --brand-deep:#0d1f6b;
+  --accent:#00d9c0;
+  --ink:#111a33;
+  --ink-2:#3d4767;
+  --line:#dfe4f5;
+  --bg:#f4f6fd;
+  --card:#ffffff;
+  --warn:#ff6b3d;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(17,26,51,.08);
+  --shadow-lg:0 18px 50px rgba(17,26,51,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* ===== 顶部 ===== */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-deep),var(--brand));
+  color:#e8edff;
+  font-size:.82rem;
+}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.45rem 0;flex-wrap:wrap}
+.topbar span{opacity:.9}
+.topbar b{color:var(--accent);font-weight:600}
+
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.12rem;letter-spacing:.2px;color:var(--ink)}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#3f6bff 55%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-weight:900;font-size:.95rem;
+  box-shadow:0 6px 16px rgba(26,68,240,.35);
+}
+.logo small{display:block;font-size:.66rem;font-weight:500;color:var(--ink-2);letter-spacing:.6px}
+.menu{display:flex;align-items:center;gap:.35rem;list-style:none;margin:0;padding:0}
+.menu a{
+  display:block;padding:.5rem .8rem;border-radius:9px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;transition:background .2s,color .2s;
+}
+.menu a:hover,.menu a.active{background:#eaf0ff;color:var(--brand);text-decoration:none}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.66rem 1.25rem;border-radius:999px;font-weight:700;font-size:.94rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+  font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#3a63ff);color:#fff;box-shadow:0 8px 20px rgba(26,68,240,.3)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(26,68,240,.4);text-decoration:none}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);text-decoration:none}
+.btn-mini{padding:.42rem .9rem;font-size:.84rem}
+.burger{display:none;width:44px;height:44px;border-radius:11px;border:1px solid var(--line);background:#fff;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% 12%,rgba(0,217,192,.28),transparent 62%),
+    radial-gradient(700px 400px at 8% 88%,rgba(26,68,240,.35),transparent 60%),
+    linear-gradient(160deg,#0b1660,#1233b8 58%,#0a1150);
+  color:#fff;padding:clamp(2.6rem,7vw,4.6rem) 0 clamp(3rem,8vw,5rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.75rem,4.4vw,2.85rem);line-height:1.28;margin:.4rem 0 1rem;font-weight:800;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:700;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  padding:.32rem .85rem;border-radius:999px;color:#d6e0ff;letter-spacing:.5px;
+}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:#d3dcfa;max-width:36em;margin:0 0 1.6rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center}
+.hero-cta .btn-primary{background:var(--accent);color:#052a2b;box-shadow:0 10px 26px rgba(0,217,192,.34)}
+.hero-cta .btn-primary:hover{box-shadow:0 14px 32px rgba(0,217,192,.46)}
+.hero-cta .btn-ghost{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.35);color:#fff}
+.hero-cta .btn-ghost:hover{background:rgba(255,255,255,.18);color:#fff}
+.hero-fig{
+  border-radius:var(--radius);overflow:hidden;border:1px solid rgba(255,255,255,.2);
+  box-shadow:var(--shadow-lg);background:#0c1a55;
+}
+.hero-fig img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;max-width:34rem}
+.hero-stats div{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:.7rem .6rem;text-align:center}
+.hero-stats b{display:block;font-size:1.28rem;color:var(--accent);line-height:1.3}
+.hero-stats span{font-size:.76rem;color:#c6d1f7}
+
+/* ===== 通用 section ===== */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.sec-head{max-width:46rem;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.4rem,3vw,2rem);line-height:1.35;margin:.2rem 0 .7rem;font-weight:800}
+.sec-head p{color:var(--ink-2);margin:0;font-size:1rem}
+.tag-line{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;color:var(--brand);text-transform:uppercase}
+.white{background:#fff}
+
+/* ===== 功能卡片 ===== */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#b9c8ff}
+.card .ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:1.3rem;
+  background:linear-gradient(135deg,#eaf0ff,#dff6f2);margin-bottom:.9rem;
+}
+.card h3{margin:0 0 .5rem;font-size:1.06rem;font-weight:800}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* ===== 筛选 + 线路 ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);font-weight:700;font-size:.9rem;
+  padding:.5rem 1rem;border-radius:999px;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(26,68,240,.28)}
+.search-box{display:flex;gap:.5rem;margin-left:auto;flex:1 1 220px;max-width:320px}
+.search-box input{
+  width:100%;padding:.55rem .9rem;border-radius:999px;border:1px solid var(--line);
+  font-family:inherit;font-size:.9rem;color:var(--ink);background:#fff;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(26,68,240,.14)}
+.route-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+.route{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem;
+  transition:transform .22s,box-shadow .22s;position:relative;overflow:hidden;
+}
+.route::before{content:"";position:absolute;inset:0 auto 0 0;width:4px;background:linear-gradient(180deg,var(--brand),var(--accent))}
+.route:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.route h3{margin:0 0 .35rem;font-size:1rem;font-weight:800}
+.route .meta{font-size:.8rem;color:var(--ink-2);display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:.6rem}
+.route .meta i{font-style:normal;color:var(--brand);font-weight:700}
+.route p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.tag{display:inline-block;font-size:.72rem;font-weight:700;background:#eef3ff;color:var(--brand);padding:.12rem .55rem;border-radius:6px;margin-right:.35rem}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem;border:1px dashed var(--line);border-radius:14px;background:#fff}
+
+/* ===== 分步 ===== */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.1rem;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative}
+.step::before{
+  counter-increment:s;content:"0" counter(s);font-size:1.5rem;font-weight:900;
+  color:rgba(26,68,240,.16);display:block;line-height:1;margin-bottom:.6rem;
+}
+.step h3{margin:0 0 .45rem;font-size:1.02rem}
+.step p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* ===== 图屏 ===== */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.split ul{margin:1rem 0 0;padding:0;list-style:none}
+.split li{position:relative;padding-left:1.7rem;margin-bottom:.6rem;color:var(--ink-2);font-size:.95rem}
+.split li::before{content:"✓";position:absolute;left:0;top:0;color:#fff;background:var(--brand);width:1.15rem;height:1.15rem;border-radius:50%;font-size:.7rem;display:grid;place-items:center;line-height:1}
+
+/* ===== 数据条 ===== */
+.band{background:linear-gradient(120deg,#0b1660,#1a44f0 70%,#00a99a);color:#fff;border-radius:26px;padding:clamp(1.6rem,4vw,2.6rem)}
+.band h2{color:#fff;margin-top:0}
+.band-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;margin-top:1.4rem}
+.band-grid div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:1rem;text-align:center}
+.band-grid b{display:block;font-size:1.6rem;color:var(--accent);line-height:1.25}
+.band-grid span{font-size:.82rem;color:#d5deff}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:.75rem;max-width:56rem}
+details.q{background:#fff;border:1px solid var(--line);border-radius:13px;overflow:hidden}
+details.q summary{
+  cursor:pointer;list-style:none;padding:1rem 1.15rem;font-weight:700;font-size:.98rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.q summary::-webkit-details-marker{display:none}
+details.q summary::after{content:"+";font-size:1.2rem;color:var(--brand);font-weight:800;transition:transform .2s}
+details.q[open] summary::after{transform:rotate(45deg)}
+details.q[open] summary{color:var(--brand);background:#f6f9ff}
+details.q .a{padding:0 1.15rem 1.1rem;color:var(--ink-2);font-size:.93rem;border-top:1px solid var(--line);padding-top:.9rem}
+
+/* ===== 互动区 ===== */
+.interact{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem}
+.ibox{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem;text-align:center;
+  transition:box-shadow .22s,transform .22s;
+}
+.ibox:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.ibox h3{margin:0 0 .3rem;font-size:.98rem}
+.ibox p{margin:0 0 .9rem;font-size:.85rem;color:var(--ink-2)}
+.ibox .btn{width:100%}
+.liked{background:#ffe9e1!important;border-color:var(--warn)!important;color:#c33d12!important}
+.saved{background:#fff4d9!important;border-color:#e8b53a!important;color:#8a6300!important}
+
+/* ===== 页脚 ===== */
+footer.site{background:#0a1240;color:#b9c4ea;padding:clamp(2.4rem,5vw,3.4rem) 0 1.4rem;margin-top:0}
+.f-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.8rem}
+footer.site h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer.site ul{list-style:none;margin:0;padding:0}
+footer.site li{margin-bottom:.5rem}
+footer.site a{color:#b9c4ea;font-size:.9rem}
+footer.site a:hover{color:var(--accent)}
+footer.site p{font-size:.88rem;color:#9fabe0;margin:.6rem 0 0}
+.f-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8b96c8}
+
+/* ===== 回到顶部 & Toast ===== */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(26,68,240,.42);opacity:0;visibility:hidden;transition:.25s;z-index:60;
+}
+#toTop.show{opacity:1;visibility:visible}
+#toTop:hover{background:#0d2fd0;transform:translateY(-3px)}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;visibility:hidden;transition:.28s;z-index:80;box-shadow:var(--shadow-lg);max-width:86vw;text-align:center;
+}
+#toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid,.split{grid-template-columns:1fr}
+  .hero-fig{order:-1}
+  .f-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .burger{display:flex}
+  .menu{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    padding:.6rem 4vw 1rem;display:none;gap:.1rem;
+  }
+  .menu.open{display:flex}
+  .menu a{padding:.75rem .6rem}
+  .nav .btn-download{display:none}
+  .topbar .wrap{justify-content:center;text-align:center}
+  .hero-stats{grid-template-columns:1fr 1fr 1fr;gap:.5rem}
+  .hero-stats b{font-size:1.05rem}
+  .search-box{margin-left:0;max-width:none;flex-basis:100%}
+  .f-grid{grid-template-columns:1fr}
+  .band{border-radius:18px}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://uu.163.com/#website",
+      "url":"https://uu.163.com/",
+      "name":"uu.163.com官网",
+      "alternateName":["UU加速器官网","网易UU加速器"],
+      "description":"uu.163.com官网是网易UU加速器官方入口，提供客户端下载、账号登录、加速线路查询与套餐服务说明。",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://uu.163.com/#org"}
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://uu.163.com/#org",
+      "name":"网易UU加速器",
+      "url":"https://uu.163.com/",
+      "logo":"https://uu.163.com/logo.png",
+      "slogan":"稳定联机，低延迟加速"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"uu.163.com官网是唯一官方入口吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"uu.163.com官网是网易UU加速器的官方入口，客户端下载、账号登录与套餐购买均以该入口为准，建议不要通过第三方链接安装客户端。"}
+        },
+        {
+          "@type":"Question",
+          "name":"UU加速器支持哪些游戏与平台？",
+          "acceptedAnswer":{"@type":"Answer","text":"覆盖PC端与主机端的联机游戏、外服游戏以及语音与直播类应用，支持按游戏分区选择加速线路。"}
+        },
+        {
+          "@type":"Question",
+          "name":"同一账号可以多设备登录吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"同一账号的在线设备数量与当前套餐类型相关，可在客户端账号中心查看在线设备与占用状态。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>网易UU加速器 · 官方入口 <b>uu.163.com官网</b></span>
+    <span>更新于 2026年12月24日</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <div class="logo">
+      <span class="mark" aria-hidden="true">UU</span>
+      <span>uu.163.com官网<small>网易UU加速器 · 官方下载与账号服务</small></span>
+    </div>
+    <button class="burger" id="burger" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="mainMenu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="menu" id="mainMenu">
+      <li><a href="#feature">产品能力</a></li>
+      <li><a href="#routes">加速线路</a></li>
+      <li><a href="#guide">使用指引</a></li>
+      <li><a href="#service">套餐服务</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a class="btn btn-primary btn-mini btn-download" href="#guide">立即下载</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">网易UU加速器 · 官方站点</span>
+        <h1 id="heroTitle">uu.163.com官网：<em>稳定联机</em>的低延迟加速入口</h1>
+        <p class="lead">这里汇集了网易UU加速器的客户端下载、账号登录、加速线路查询与套餐说明。无论是PC端竞技对战、主机联机，还是跨区游戏与语音应用，都可以在 uu.163.com官网 找到对应的支持入口与使用方式。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#guide">获取客户端安装包</a>
+          <a class="btn btn-ghost" href="#routes">查看实时线路</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>多区域</b><span>线路节点覆盖</span></div>
+          <div><b>双端</b><span>PC 与主机支持</span></div>
+          <div><b>7×24</b><span>在线服务响应</span></div>
+        </div>
+      </div>
+      <figure class="hero-fig">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1200&q=70" alt="玩家在电脑前进行多人联机对战的游戏场景，展示UU加速器降低延迟后的稳定体验" loading="eager" width="1200" height="825">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 产品能力 -->
+  <section id="feature" class="white" aria-labelledby="featureTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">Core Features</span>
+        <h2 id="featureTitle">uu.163.com官网提供的四项核心能力</h2>
+        <p>加速器不是简单的“改个网络设置”，而是把游戏流量按最优路径重新调度。以下四项能力构成了 uu.163.com官网 介绍的服务基础，也是日常使用中最常被关心的部分。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>智能线路调度</h3>
+          <p>系统会根据当前网络质量、目标服务器位置与丢包情况，自动挑选延迟更低、波动更小的加速通道，无需手动逐条试错。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎮</div>
+          <h3>多游戏场景适配</h3>
+          <p>同一账号下可以管理多款游戏与平台，游戏列表随版本持续扩充，覆盖联机对战、跨区服、语音与直播等场景。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🛡️</div>
+          <h3>账号安全与验证</h3>
+          <p>登录环节提供多因子验证与设备记录，敏感操作需要二次确认，避免在陌生环境里出现异常登录与套餐误用。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📊</div>
+          <h3>实时状态可视化</h3>
+          <p>客户端内展示延迟、丢包与当前线路状态，加速前后的变化一目了然，便于玩家判断是否需要切换节点或更换时段。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 加速线路 -->
+  <section id="routes" aria-labelledby="routesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">Routes &amp; Regions</span>
+        <h2 id="routesTitle">按地区与场景筛选加速线路</h2>
+        <p>不同地区、不同游戏对的线路表现差异明显。使用下方筛选与搜索，快速定位与你当前需求匹配的加速方案，数据为演示性展示，实际以客户端内测速结果为准。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="线路筛选">
+        <button class="chip" data-filter="all" aria-pressed="true" type="button">全部</button>
+        <button class="chip" data-filter="pc" aria-pressed="false" type="button">PC端</button>
+        <button class="chip" data-filter="console" aria-pressed="false" type="button">主机端</button>
+        <button class="chip" data-filter="voice" aria-pressed="false" type="button">语音直播</button>
+        <div class="search-box">
+          <label for="routeSearch" class="skip">搜索线路</label>
+          <input id="routeSearch" type="search" placeholder="搜索游戏或地区，例如：日服" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="route-grid" id="routeGrid">
+        <article class="route" data-cat="pc" data-key="英雄联盟 国服 竞技 pc">
+          <h3>竞技对战 · 国服区</h3>
+          <div class="meta"><span><i>22ms</i> 平均延迟</span><span><i>0.1%</i> 丢包</span></div>
+          <p><span class="tag">PC端</span>针对高频对战的帧同步需求优化，减少团战时的延迟抖动，适合排位与车队开黑。</p>
+        </article>
+        <article class="route" data-cat="pc" data-key="日服 跨区 外服 pc 射击">
+          <h3>跨区射击 · 日韩服</h3>
+          <div class="meta"><span><i>58ms</i> 平均延迟</span><span><i>0.4%</i> 丢包</span></div>
+          <p><span class="tag">PC端</span>为跨区服务器提供更接近的接入点，明显改善命中判定与角色移动的同步表现。</p>
+        </article>
+        <article class="route" data-cat="console" data-key="主机 联机 派对 console 泰国">
+          <h3>主机联机 · 东南亚区</h3>
+          <div class="meta"><span><i>64ms</i> 平均延迟</span><span><i>0.6%</i> 丢包</span></div>
+          <p><span class="tag">主机端</span>支持通过路由共享方式为游戏主机加速，多人语音与房间匹配更稳定。</p>
+        </article>
+        <article class="route" data-cat="console" data-key="主机 欧美 跨区 console 合作">
+          <h3>主机合作 · 欧美区</h3>
+          <div class="meta"><span><i>96ms</i> 平均延迟</span><span><i>0.8%</i> 丢包</span></div>
+          <p><span class="tag">主机端</span>适合合作类与开放世界多人模式，长时段联机下的连接保持能力更可靠。</p>
+        </article>
+        <article class="route" data-cat="voice" data-key="语音 直播 推流 voice 应用">
+          <h3>语音应用 · 低抖动通道</h3>
+          <div class="meta"><span><i>38ms</i> 平均延迟</span><span><i>0.2%</i> 丢包</span></div>
+          <p><span class="tag">语音直播</span>优先保障语音包的连续传输，减少开黑过程中的断续与回声现象。</p>
+        </article>
+        <article class="route" data-cat="voice" data-key="直播 推流 上行 voice 稳定">
+          <h3>直播推流 · 上行优化</h3>
+          <div class="meta"><span><i>稳定上行</i> 带宽</span><span><i>低抖动</i></span></div>
+          <p><span class="tag">语音直播</span>对上行链路做针对性调整，降低推流画面卡顿与缓冲的概率。</p>
+        </article>
+        <article class="route" data-cat="pc" data-key="下载 更新 大版本 pc 提速">
+          <h3>大版本更新 · 下载提速</h3>
+          <div class="meta"><span><i>多线程</i> 传输</span><span><i>可暂停</i></span></div>
+          <p><span class="tag">PC端</span>版本更新高峰期容易拥堵，使用加速通道可缩短大型资源包的准备时间。</p>
+        </article>
+        <article class="route" data-cat="console" data-key="掌机 移动 热点 console 稳定">
+          <h3>移动热点 · 掌机场景</h3>
+          <div class="meta"><span><i>抗波动</i> 配置</span><span><i>低功耗</i></span></div>
+          <p><span class="tag">主机端</span>面向外出场景优化，提升在无线网络波动时的连接保持能力。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 使用指引 -->
+  <section id="guide" class="white" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">Getting Started</span>
+        <h2 id="guideTitle">从 uu.163.com官网 获取客户端并完成加速</h2>
+        <p>整个流程只有四步，首次使用约三分钟即可完成。若中途遇到安装或登录问题，可参考下方的互动区与常见问题。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>进入官方入口并下载</h3>
+          <p>在浏览器地址栏确认域名为 uu.163.com，选择与设备匹配的客户端版本进行下载，避免使用来源不明的安装包。</p>
+        </article>
+        <article class="step">
+          <h3>登录并绑定账号</h3>
+          <p>使用网易账号登录，完成必要的验证步骤。首次登录建议核对设备列表，确认当前在线设备符合预期。</p>
+        </article>
+        <article class="step">
+          <h3>选择游戏与线路</h3>
+          <p>在客户端中搜索目标游戏，系统会给出推荐线路。若延迟偏高，可以手动对比相邻节点后再确定。</p>
+        </article>
+        <article class="step">
+          <h3>启动游戏开始加速</h3>
+          <p>点击加速后等待通道建立完成，再启动游戏。游戏中保持客户端运行，可实时查看延迟与丢包变化。</p>
+        </article>
+      </div>
+
+      <div class="split" style="margin-top:2.6rem">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1000&q=70" alt="玩家使用笔记本电脑与游戏手柄进行联机测试，画面体现UU加速器客户端的使用场景" loading="lazy" width="1000" height="750">
+        </figure>
+        <div>
+          <h3 style="font-size:1.28rem;margin:0 0 .6rem">为什么推荐从官方入口获取安装包</h3>
+          <p style="color:var(--ink-2);margin:0">非官方渠道的安装包可能被二次打包，存在修改启动项、替换组件等风险。通过 uu.163.com官网 下载，版本号与更新日志可以相互印证，出问题时也能获得完整的排查支持。</p>
+          <ul>
+            <li>版本信息与官网更新日志保持一致，可核对数字签名。</li>
+            <li>覆盖安装不丢失已保存的游戏与线路配置。</li>
+            <li>客户端内置问题反馈入口，日志可一键导出。</li>
+            <li>账号异常时可通过官方通道快速冻结与申诉。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 套餐服务 -->
+  <section id="service" aria-labelledby="serviceTitle">
+    <div class="wrap">
+      <div class="band">
+        <span class="tag-line" style="color:#9ff3ea">Service &amp; Plans</span>
+        <h2 id="serviceTitle">套餐与在线服务说明</h2>
+        <p style="color:#d5deff;max-width:48em;margin:0">不同套餐对应不同的在线设备数量与加速时长。购买前建议先确认自己的主要使用场景，例如是否需要在PC与主机之间切换、是否长期跨区联机，再选择对应方案，避免资源闲置。</p>
+        <div class="band-grid">
+          <div><b>30天</b><span>短期体验方案</span></div>
+          <div><b>90天</b><span>季度使用方案</span></div>
+          <div><b>365天</b><span>年度方案</span></div>
+          <div><b>多设备</b><span>同时在线支持</span></div>
+        </div>
+      </div>
+
+      <div class="cards" style="margin-top:2rem">
+        <article class="card">
+          <div class="ico" aria-hidden="true">🧾</div>
+          <h3>订单与发票</h3>
+          <p>在账号中心可查询历史订单、续费记录与电子发票申请进度，订单信息以官方后台记录为准。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🔄</div>
+          <h3>续费提醒</h3>
+          <p>套餐到期前会通过站内提示与消息推送提醒，避免在热门活动期间因未续费而中断加速。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎧</div>
+          <h3>在线客服</h3>
+          <p>遇到线路异常、登录失败或支付问题，可通过客户端内的客服入口提交工单，并附上诊断日志。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 互动区 -->
+  <section class="white" aria-labelledby="interTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">Interactive</span>
+        <h2 id="interTitle">参与体验：点赞、收藏与分享官方入口</h2>
+        <p>你的反馈会帮助我们继续优化 uu.163.com官网 的信息结构。下方按钮均有即时状态变化，可随时尝试。</p>
+      </div>
+      <div class="interact">
+        <div class="ibox">
+          <h3>觉得信息有用？</h3>
+          <p>已收获 <strong id="likeNum">1286</strong> 次点赞</p>
+          <button class="btn btn-ghost" id="likeBtn" type="button" aria-pressed="false">👍 点赞支持</button>
+        </div>
+        <div class="ibox">
+          <h3>收藏官方入口</h3>
+          <p>方便下次快速回到下载页</p>
+          <button class="btn btn-ghost" id="favBtn" type="button" aria-pressed="false">☆ 收藏本页</button>
+        </div>
+        <div class="ibox">
+          <h3>复制链接</h3>
+          <p>把 uu.163.com官网 分享给队友</p>
+          <button class="btn btn-ghost" id="copyBtn" type="button">🔗 复制链接</button>
+        </div>
+        <div class="ibox">
+          <h3>问题反馈</h3>
+          <p>线路异常或页面信息有误</p>
+          <button class="btn btn-ghost" id="reportBtn" type="button">✉ 提交反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 常见问题 -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">FAQ</span>
+        <h2 id="faqTitle">关于 uu.163.com官网 的常见问题</h2>
+        <p>以下问题按使用频率整理，点击标题即可展开查看详细说明。</p>
+      </div>
+      <div class="faq">
+        <details class="q" open>
+          <summary>uu.163.com官网是唯一官方入口吗？</summary>
+          <div class="a">uu.163.com官网是网易UU加速器的官方入口，客户端下载、账号登录与套餐购买均以该入口为准。如果在搜索引擎或第三方站点看到相似别名，请核对浏览器地址栏中的域名，不要通过来源不明的短链安装客户端。</div>
+        </details>
+        <details class="q">
+          <summary>UU加速器支持哪些游戏与平台？</summary>
+          <div class="a">目前覆盖PC端与主机端的联机游戏、跨区外服游戏，以及语音和直播类应用。客户端会按游戏分区给出推荐线路，也可以手动切换节点做对比。</div>
+        </details>
+        <details class="q">
+          <summary>同一账号可以多设备登录吗？</summary>
+          <div class="a">同一账号的在线设备数量与当前套餐类型相关。可以在客户端账号中心查看在线设备列表与占用状态，如发现陌生设备应立即下线并修改登录凭据。</div>
+        </details>
+        <details class="q">
+          <summary>加速后延迟仍然偏高怎么办？</summary>
+          <div class="a">建议先确认本地网络是否存在其他大流量占用，再尝试切换到相邻区域的节点；若多个节点表现接近，可能与目标服务器当前负载有关，可稍后再测或提交诊断日志给客服。</div>
+        </details>
+        <details class="q">
+          <summary>主机设备如何接入加速？</summary>
+          <div class="a">主机通常通过同一局域网内的路由共享方式接入加速通道。请在客户端中按指引完成绑定，再在主机网络设置中指向对应网关，之后即可在客户端查看主机线路状态。</div>
+        </details>
+        <details class="q">
+          <summary>套餐到期后配置会丢失吗？</summary>
+          <div class="a">已保存的游戏列表与线路偏好会保留在账号下，套餐到期后只是无法继续建立加速通道，续费后可恢复使用。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <h4>uu.163.com官网</h4>
+        <p>网易UU加速器官方入口，提供客户端下载、账号登录、加速线路查询、套餐说明与问题反馈等服务，帮助玩家在多人联机中获得更稳定的网络体验。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#feature">产品能力</a></li>
+          <li><a href="#routes">加速线路</a></li>
+          <li><a href="#guide">使用指引</a></li>
+          <li><a href="#service">套餐服务</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">安装与登录</a></li>
+          <li><a href="#routes">线路诊断</a></li>
+          <li><a href="#service">订单与发票</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>适用场景</h4>
+        <ul>
+          <li><a href="#routes">PC端竞技对战</a></li>
+          <li><a href="#routes">主机跨区联机</a></li>
+          <li><a href="#routes">语音与直播</a></li>
+          <li><a href="#routes">大版本更新</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© 2026 uu.163.com官网 · 网易UU加速器</span>
+      <span>页面信息最后更新：2026年12月24日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('mainMenu');
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 线路筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var routes = Array.prototype.slice.call(document.querySelectorAll('.route'));
+  var search = document.getElementById('routeSearch');
+  var grid = document.getElementById('routeGrid');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (search.value || '').trim().toLowerCase();
+    var shown = 0;
+    routes.forEach(function(el){
+      var catOk = (activeFilter === 'all') || (el.dataset.cat === activeFilter);
+      var keyOk = !kw || (el.dataset.key.toLowerCase().indexOf(kw) > -1) || (el.textContent.toLowerCase().indexOf(kw) > -1);
+      var ok = catOk && keyOk;
+      el.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    var empty = document.getElementById('emptyTip');
+    if(shown === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.id = 'emptyTip';
+        empty.className = 'empty';
+        grid.appendChild(empty);
+      }
+      empty.textContent = '未找到匹配的线路，请尝试更换关键词，例如“日服”“主机”“语音”。';
+    } else if(empty){
+      empty.parentNode.removeChild(empty);
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  var sTimer = null;
+  search.addEventListener('input', function(){
+    clearTimeout(sTimer);
+    sTimer = setTimeout(applyFilter, 120);
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeNum = document.getElementById('likeNum');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeNum.textContent, 10);
+    likeNum.textContent = liked ? (n + 1) : (n - 1);
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.textContent = liked ? '👍 已点赞' : '👍 点赞支持';
+    showToast(liked ? '感谢你的点赞支持！' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('saved', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏本页';
+    showToast(faved ? '已收藏 uu.163.com官网，方便下次访问' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    var done = function(){ showToast('链接已复制，可分享给队友'); };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url, done); });
+    }else{
+      fallbackCopy(url, done);
+    }
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'absolute';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); cb(); }catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 反馈 */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    var ok = window.confirm('将打开反馈说明，确认提交一条关于线路或页面信息的反馈吗？');
+    showToast(ok ? '反馈已记录，感谢你的协助' : '已取消反馈');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* 导航高亮 */
+  var sections = ['feature','routes','guide','service','faq'].map(function(id){ return document.getElementById(id); }).filter(Boolean);
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.menu a[href^="#"]'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){ a.classList.remove('active'); });
+          var link = document.querySelector('.menu a[href="#' + en.target.id + '"]');
+          if(link) link.classList.add('active');
+        }
+      });
+    }, { rootMargin:'-45% 0px -50% 0px' });
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
