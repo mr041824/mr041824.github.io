@@ -1,0 +1,1024 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>主播陪玩_游戏主播陪玩平台_语音陪玩在线下单</title>
+<meta name="description" content="主播陪玩一站式平台，提供游戏主播陪玩、语音陪玩、上分陪练与娱乐开黑服务，支持在线筛选主播、预约下单与实时评价。">
+<meta name="keywords" content="主播陪玩,游戏主播陪玩,语音陪玩,陪玩平台,陪玩上分">
+<meta name="author" content="星澜陪玩">
+<meta property="og:title" content="主播陪玩_游戏主播陪玩平台_语音陪玩在线下单">
+<meta property="og:description" content="主播陪玩一站式平台，提供游戏主播陪玩、语音陪玩、上分陪练与娱乐开黑服务，支持在线筛选主播、预约下单与实时评价。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2b3a67">
+<link rel="canonical" href="https://www.xinglan-peiwan.example/">
+<style>
+:root{
+  --brand:#2b3a67;
+  --brand-2:#4a5fa5;
+  --accent:#f2694b;
+  --accent-2:#ffb703;
+  --ink:#1d2333;
+  --muted:#5c6478;
+  --line:#e2e6f0;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(43,58,103,.10);
+  --shadow-lg:0 16px 44px rgba(43,58,103,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-2);color:#fff}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.2px}
+h1{font-size:clamp(1.7rem,4.4vw,2.65rem);font-weight:800}
+h2{font-size:clamp(1.35rem,2.8vw,1.95rem);font-weight:800;color:var(--brand)}
+h3{font-size:clamp(1.05rem,1.8vw,1.22rem);font-weight:700;color:var(--ink)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92%);margin:0 auto}
+.section{padding:clamp(3rem,6vw,5.5rem) 0}
+.section-head{max-width:760px;margin-bottom:2.2rem}
+.section-head p{color:var(--muted);margin:0}
+.eyebrow{
+  display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:.16em;
+  color:var(--brand-2);background:#e8ecf9;border-radius:999px;padding:.28em .95em;margin-bottom:.9rem;
+}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:900;font-size:1.16rem;color:var(--brand);letter-spacing:.5px}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(43,58,103,.35);
+}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+nav.main-nav a{
+  display:block;padding:.45rem .72rem;border-radius:9px;font-size:.93rem;font-weight:600;color:var(--ink);
+  transition:background .18s ease,color .18s ease;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:#eef1fa;color:var(--brand);text-decoration:none}
+nav.main-nav a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--line);
+  background:#fff;border-radius:11px;cursor:pointer;padding:0;align-items:center;justify-content:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand);position:relative;border-radius:2px}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--brand);border-radius:2px;
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+.bar-cta{
+  display:inline-block;background:linear-gradient(135deg,var(--accent),#ff8a5c);color:#fff;font-weight:700;
+  padding:.55rem 1.1rem;border-radius:999px;font-size:.9rem;white-space:nowrap;border:0;cursor:pointer;
+  box-shadow:0 8px 20px rgba(242,105,75,.32);transition:transform .18s ease,box-shadow .18s ease;
+}
+.bar-cta:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(242,105,75,.4);text-decoration:none;color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(1000px 520px at 12% -10%,rgba(74,95,165,.85),transparent 60%),
+    radial-gradient(760px 480px at 92% 8%,rgba(242,105,75,.55),transparent 62%),
+    linear-gradient(160deg,#1b2444 0%,#2b3a67 55%,#3c4c86 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.13) 1px,transparent 1px);
+  background-size:26px 26px;opacity:.5;pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;padding:clamp(3.2rem,7vw,6rem) 0 clamp(3rem,6vw,5rem);
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero h1 em{font-style:normal;color:var(--accent-2)}
+.hero .lead{font-size:clamp(1rem,1.5vw,1.12rem);color:#dbe2f6;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.6rem 0 1.4rem}
+.btn-primary,.btn-ghost{
+  display:inline-block;padding:.78rem 1.6rem;border-radius:999px;font-weight:700;font-size:.98rem;cursor:pointer;
+  border:0;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),#ff9466);color:#fff;box-shadow:0 10px 24px rgba(242,105,75,.38)}
+.btn-primary:hover{transform:translateY(-2px);color:#fff;text-decoration:none;box-shadow:0 14px 30px rgba(242,105,75,.48)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.4rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.2)}
+.hero-stats div strong{display:block;font-size:1.5rem;font-weight:900;color:#fff}
+.hero-stats div span{font-size:.85rem;color:#c3cdec}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:22px;
+  padding:1.3rem;backdrop-filter:blur(10px);box-shadow:0 22px 50px rgba(10,16,40,.35);
+}
+.hero-card h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.stream-list{display:grid;gap:.7rem}
+.stream-item{
+  display:flex;align-items:center;gap:.8rem;background:rgba(255,255,255,.1);border-radius:14px;padding:.7rem .85rem;
+  transition:background .2s ease,transform .2s ease;
+}
+.stream-item:hover{background:rgba(255,255,255,.2);transform:translateX(4px)}
+.stream-item img{width:46px;height:46px;border-radius:50%;object-fit:cover;flex:0 0 auto;border:2px solid rgba(255,255,255,.5)}
+.stream-item .meta{flex:1;min-width:0}
+.stream-item .meta strong{display:block;color:#fff;font-size:.94rem}
+.stream-item .meta small{color:#c9d3f0;font-size:.8rem}
+.live-dot{width:8px;height:8px;border-radius:50%;background:#ff5b6e;box-shadow:0 0 0 4px rgba(255,91,110,.25);flex:0 0 auto}
+
+/* cards grid */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#cfd8f2}
+.card .icon{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:1.25rem;
+  background:linear-gradient(135deg,#e8ecf9,#f7e9e4);margin-bottom:.9rem;
+}
+.card p{color:var(--muted);font-size:.95rem;margin:0}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.42rem 1.05rem;font-size:.9rem;font-weight:600;cursor:pointer;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{position:relative;flex:1 1 240px;min-width:200px}
+.search-box input{
+  width:100%;padding:.55rem 1rem .55rem 2.3rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.92rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(74,95,165,.18)}
+.search-box::before{content:"🔍";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);font-size:.85rem;opacity:.6}
+.empty-tip{display:none;text-align:center;color:var(--muted);padding:2rem;font-size:.95rem}
+
+/* anchors */
+.anchor-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);transition:transform .22s ease,box-shadow .22s ease;display:flex;flex-direction:column;
+}
+.anchor-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.anchor-cover{position:relative}
+.anchor-cover img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(29,35,51,.82);color:#fff;font-size:.74rem;font-weight:700;
+  padding:.2em .7em;border-radius:999px;backdrop-filter:blur(4px);
+}
+.badge.hot{background:linear-gradient(135deg,var(--accent),#ff9a6e)}
+.anchor-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.anchor-name{display:flex;align-items:center;gap:.6rem}
+.anchor-name img{width:38px;height:38px;border-radius:50%;object-fit:cover;border:2px solid #eef1fa}
+.anchor-name strong{font-size:1rem}
+.anchor-name small{display:block;color:var(--muted);font-size:.78rem}
+.anchor-tags{display:flex;flex-wrap:wrap;gap:.35rem}
+.tag{background:#eef1fa;color:var(--brand-2);font-size:.75rem;font-weight:600;padding:.16em .62em;border-radius:6px}
+.anchor-desc{color:var(--muted);font-size:.88rem;margin:0}
+.anchor-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.price{color:var(--accent);font-weight:800;font-size:1rem}
+.price small{color:var(--muted);font-weight:500;font-size:.76rem}
+.actions{display:flex;gap:.4rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.34rem .66rem;font-size:.8rem;font-weight:700;
+  color:var(--muted);cursor:pointer;font-family:inherit;transition:all .18s ease;white-space:nowrap;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn.liked{background:#ffeee9;border-color:var(--accent);color:var(--accent)}
+.mini-btn.saved{background:#fff7e0;border-color:var(--accent-2);color:#b07d00}
+
+/* steps */
+.steps{counter-reset:step;display:grid;gap:1.2rem;grid-template-columns:repeat(4,1fr)}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.3rem;position:relative;
+  box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:2.1rem;font-weight:900;color:#e6ebf8;display:block;line-height:1;margin-bottom:.5rem;
+}
+.step h3{font-size:1.02rem;margin-bottom:.4rem}
+.step p{color:var(--muted);font-size:.92rem;margin:0}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow-lg);width:100%;aspect-ratio:4/3;object-fit:cover}
+.check-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.check-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.96rem;color:var(--ink)}
+.check-list li::before{
+  content:"✓";flex:0 0 auto;width:22px;height:22px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:.78rem;
+  display:grid;place-items:center;font-weight:700;margin-top:.28rem;
+}
+
+/* faq */
+.faq{display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1.05rem 1.2rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;font-family:inherit;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .plus{flex:0 0 auto;font-size:1.2rem;color:var(--accent);transition:transform .22s ease}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{color:var(--muted);font-size:.94rem;margin:.2rem 0 1.1rem}
+
+/* stats band */
+.band{
+  background:linear-gradient(140deg,#243057,#3c4c86);color:#fff;border-radius:24px;
+  padding:clamp(2rem,4vw,3rem);display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;text-align:center;
+}
+.band strong{display:block;font-size:clamp(1.5rem,3vw,2.1rem);font-weight:900;color:var(--accent-2)}
+.band span{font-size:.9rem;color:#cfd8f2}
+
+/* review */
+.grid-3 .card.review p{color:var(--ink);font-size:.95rem}
+.review-author{display:flex;align-items:center;gap:.7rem;margin-top:1rem;padding-top:.9rem;border-top:1px solid var(--line)}
+.review-author img{width:42px;height:42px;border-radius:50%;object-fit:cover}
+.review-author strong{display:block;font-size:.92rem}
+.review-author small{color:var(--muted);font-size:.8rem}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,#2b3a67,#4a5fa5);color:#fff;border-radius:26px;padding:clamp(2.2rem,5vw,3.6rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;box-shadow:var(--shadow-lg);
+}
+.cta h2{color:#fff}
+.cta p{color:#d5ddf5;margin:0 0 1.4rem}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 200px;padding:.78rem 1.1rem;border-radius:999px;border:0;font-size:.95rem;font-family:inherit;
+  color:var(--ink);
+}
+.cta-form button{
+  border:0;border-radius:999px;padding:.78rem 1.7rem;font-weight:800;font-size:.95rem;cursor:pointer;
+  background:linear-gradient(135deg,var(--accent),#ff9466);color:#fff;font-family:inherit;
+  box-shadow:0 10px 24px rgba(0,0,0,.24);transition:transform .18s ease;
+}
+.cta-form button:hover{transform:translateY(-2px)}
+.form-msg{margin-top:.9rem;font-size:.9rem;color:var(--accent-2);min-height:1.4em}
+
+/* footer */
+footer.site{background:#161d33;color:#b7c0d8;padding:3.2rem 0 1.6rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+footer.site a{color:#b7c0d8;font-size:.92rem}
+footer.site a:hover{color:var(--accent-2)}
+.foot-brand{display:flex;align-items:center;gap:.55rem;font-weight:900;color:#fff;font-size:1.1rem;margin-bottom:.8rem}
+.foot-brand .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand-2),var(--accent));display:grid;place-items:center;font-size:.85rem}
+.foot-bottom{margin-top:2.4rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12);font-size:.85rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* back to top + toast */
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 10px 24px rgba(43,58,103,.4);
+  opacity:0;visibility:hidden;transition:opacity .25s ease,transform .25s ease,visibility .25s;
+  z-index:70;
+}
+.back-top.show{opacity:1;visibility:visible;transform:translateY(-4px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);z-index:90;
+  background:rgba(29,35,51,.94);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  opacity:0;visibility:hidden;transition:all .28s ease;box-shadow:0 12px 30px rgba(0,0,0,.28);max-width:86vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .band{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .hero-inner{grid-template-columns:1fr}
+  .hero-card{order:-1}
+}
+@media (max-width:860px){
+  .nav-toggle{display:flex}
+  .bar-cta{display:none}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 30px rgba(43,58,103,.14);max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.main-nav.open{max-height:460px}
+  nav.main-nav ul{flex-direction:column;padding:.7rem 4%;gap:.2rem}
+  nav.main-nav a{padding:.7rem .8rem;font-size:1rem}
+  header.site{position:sticky}
+  .bar{position:relative}
+}
+@media (max-width:768px){
+  .grid-3{grid-template-columns:1fr}
+  .grid-2{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+  .section{padding:2.6rem 0}
+}
+@media (max-width:560px){
+  .grid-4{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .band{grid-template-columns:1fr;gap:1.1rem}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-actions .btn-primary,.hero-actions .btn-ghost{width:100%;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.xinglan-peiwan.example/#website",
+      "name":"星澜陪玩",
+      "alternateName":"主播陪玩平台",
+      "url":"https://www.xinglan-peiwan.example/",
+      "inLanguage":"zh-CN",
+      "description":"主播陪玩一站式平台，提供游戏主播陪玩、语音陪玩、上分陪练与娱乐开黑服务。",
+      "publisher":{"@id":"https://www.xinglan-peiwan.example/#org"}
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.xinglan-peiwan.example/#org",
+      "name":"星澜陪玩",
+      "url":"https://www.xinglan-peiwan.example/",
+      "logo":"https://www.xinglan-peiwan.example/logo.png",
+      "foundingDate":"2019",
+      "areaServed":"CN",
+      "description":"专注主播陪玩服务的在线平台，覆盖游戏主播陪玩、语音陪玩、上分陪练与娱乐开黑。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"主播陪玩下单后多久可以开始服务？",
+          "acceptedAnswer":{"@type":"Answer","text":"在线主播通常十分钟内可接单响应，预约档期会在约定时间前十五分钟提醒，超时未响应可一键改派。"}
+        },
+        {
+          "@type":"Question",
+          "name":"语音陪玩和游戏主播陪玩有什么区别？",
+          "acceptedAnswer":{"@type":"Answer","text":"语音陪玩以连麦聊天、点歌陪伴、深夜电台为主，游戏主播陪玩则围绕排位上分、开黑组队与对局教学展开。"}
+        },
+        {
+          "@type":"Question",
+          "name":"如何判断陪玩主播是否靠谱？",
+          "acceptedAnswer":{"@type":"Answer","text":"可查看真实评价、完成单量、擅长游戏标签以及实名与声纹认证标识，优先选择复购率高的主播。"}
+        },
+        {
+          "@type":"Question",
+          "name":"陪玩服务不满意怎么处理？",
+          "acceptedAnswer":{"@type":"Answer","text":"可在订单结束后四十八小时内提交申诉，平台客服核验对局记录与聊天记录后，按实际情况提供改派或差额退还。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="星澜陪玩 首页">
+      <span class="mark" aria-hidden="true">星</span>
+      <span>星澜陪玩</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#service">服务内容</a></li>
+        <li><a href="#anchors">人气主播</a></li>
+        <li><a href="#flow">下单流程</a></li>
+        <li><a href="#standard">服务标准</a></li>
+        <li><a href="#reviews">真实评价</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a class="bar-cta" href="#join">预约主播陪玩</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">主播陪玩 · 实时响应</span>
+        <h1>主播陪玩平台，把每一局开黑交<em>给懂你的人</em></h1>
+        <p class="lead">星澜陪玩专注游戏主播陪玩与语音陪玩服务，覆盖排位上分、娱乐开黑、深夜电台与对局教学四类场景。全部主播经过实名与声纹双重认证，支持按游戏、段位、声线、风格在线筛选，下单后十分钟内响应，不满意可一键改派。</p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#anchors">浏览在线主播</a>
+          <a class="btn-ghost" href="#flow">了解下单流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3800+</strong><span>认证主播在册</span></div>
+          <div><strong>96.4%</strong><span>服务好评率</span></div>
+          <div><strong>10 分钟</strong><span>平均接单响应</span></div>
+          <div><strong>24 小时</strong><span>全天客服值守</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="当前在线主播">
+        <h3>正在接单的主播陪玩</h3>
+        <div class="stream-list">
+          <div class="stream-item">
+            <img src="https://images.unsplash.com/photo-1616763355603-9755a640a287?auto=format&fit=crop&w=120&q=70" alt="游戏主播陪玩小屿正在直播排位赛" loading="lazy" width="46" height="46">
+            <div class="meta"><strong>小屿 · 王者排位</strong><small>语音陪玩 · 87 单好评</small></div>
+            <span class="live-dot" aria-label="在线"></span>
+          </div>
+          <div class="stream-item">
+            <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=120&q=70" alt="语音陪玩主播阿澈在录音棚连麦" loading="lazy" width="46" height="46">
+            <div class="meta"><strong>阿澈 · 深夜电台</strong><small>连麦陪伴 · 声音温柔</small></div>
+            <span class="live-dot" aria-label="在线"></span>
+          </div>
+          <div class="stream-item">
+            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=120&q=70" alt="射击类主播陪玩鹿鸣正在组队开黑" loading="lazy" width="46" height="46">
+            <div class="meta"><strong>鹿鸣 · 射击开黑</strong><small>车队带飞 · 指挥清晰</small></div>
+            <span class="live-dot" aria-label="在线"></span>
+          </div>
+          <div class="stream-item">
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=120&q=70" alt="娱乐陪玩主播南风主打开黑气氛组" loading="lazy" width="46" height="46">
+            <div class="meta"><strong>南风 · 娱乐陪玩</strong><small>气氛担当 · 段子不断</small></div>
+            <span class="live-dot" aria-label="在线"></span>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- SERVICE -->
+  <section class="section" id="service">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">服务内容</span>
+        <h2>四类主播陪玩场景，覆盖上分与陪伴的每个时刻</h2>
+        <p>无论是冲榜排位、组队开黑，还是下班后找人聊聊，星澜陪玩都提供对应的主播陪玩方案。每一类服务都配有明确的时长、清晰的价格和可追溯的服务记录。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <div class="icon" aria-hidden="true">🎮</div>
+          <h3>排位上分陪练</h3>
+          <p>由高段位游戏主播陪玩带队，围绕补刀、视野、团战站位进行针对性复盘。适合想稳步上分、又希望有人实时指点的玩家，对局结束后附一份简明复盘要点。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🎤</div>
+          <h3>语音陪玩连麦</h3>
+          <p>主打声音陪伴的语音陪玩，支持点歌、读文、深夜电台与日常闲聊。主播均提供声线试听，连麦前可先听三十秒样音，再决定是否开单，避免风格不合。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🤝</div>
+          <h3>娱乐开黑组队</h3>
+          <p>三到五人的娱乐车队，主播负责气氛与节奏，适合周末放松、朋友聚会。娱乐陪玩不追求胜负，更看重过程中的笑声、互动与默契配合。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">📚</div>
+          <h3>对局教学复盘</h3>
+          <p>面向新手的进阶教学，主播陪玩逐局讲解运营思路与资源取舍，并给出可执行的练习清单。适合刚入坑、被朋友带飞却看不懂节奏的玩家。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANCHORS -->
+  <section class="section" id="anchors" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">人气主播</span>
+        <h2>按标签筛选在线的主播陪玩</h2>
+        <p>在下方输入游戏名、声线或风格关键词，即可实时过滤当前可接单的主播陪玩。点击卡片中的点赞与收藏按钮，会即时记录你的偏好，方便下次快速找到。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <div class="search-box">
+          <input type="search" id="anchorSearch" placeholder="搜索主播、游戏或风格，如：排位、温柔、射击" aria-label="搜索主播陪玩">
+        </div>
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="排位">排位上分</button>
+        <button class="chip" data-cat="语音">语音陪伴</button>
+        <button class="chip" data-cat="开黑">娱乐开黑</button>
+        <button class="chip" data-cat="教学">教学复盘</button>
+      </div>
+
+      <div class="grid grid-3" id="anchorGrid">
+
+        <article class="anchor-card" data-cat="排位" data-key="小屿 王者排位 上分 指挥 男声">
+          <div class="anchor-cover">
+            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=640&q=70" alt="游戏主播陪玩小屿在电脑前进行排位陪练" loading="lazy" width="640" height="440">
+            <span class="badge hot">高分段</span>
+          </div>
+          <div class="anchor-body">
+            <div class="anchor-name">
+              <img src="https://images.unsplash.com/photo-1616763355603-9755a640a287?auto=format&fit=crop&w=100&q=70" alt="小屿头像" loading="lazy" width="38" height="38">
+              <div><strong>小屿</strong><small>排位指挥 · 认证 3 年</small></div>
+            </div>
+            <div class="anchor-tags"><span class="tag">排位</span><span class="tag">指挥</span><span class="tag">男声</span></div>
+            <p class="anchor-desc">擅长节奏型上分，讲解清晰，喜欢边打边说明决策理由，适合想真正学会配合的玩家。</p>
+            <div class="anchor-foot">
+              <span class="price">¥39<small> /局</small></span>
+              <div class="actions">
+                <button class="mini-btn like-btn" aria-pressed="false">👍 <span>128</span></button>
+                <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="anchor-card" data-cat="语音" data-key="阿澈 深夜电台 语音陪玩 读文 温柔 男声">
+          <div class="anchor-cover">
+            <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=640&q=70" alt="语音陪玩主播阿澈使用麦克风进行深夜电台直播" loading="lazy" width="640" height="440">
+            <span class="badge">电台</span>
+          </div>
+          <div class="anchor-body">
+            <div class="anchor-name">
+              <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=100&q=70" alt="阿澈头像" loading="lazy" width="38" height="38">
+              <div><strong>阿澈</strong><small>深夜电台 · 声线温柔</small></div>
+            </div>
+            <div class="anchor-tags"><span class="tag">语音</span><span class="tag">读文</span><span class="tag">点歌</span></div>
+            <p class="anchor-desc">声音偏低沉，擅长把普通聊天聊出松弛感，适合睡前连麦、通勤路上或者加班之后的解压时段。</p>
+            <div class="anchor-foot">
+              <span class="price">¥29<small> /小时</small></span>
+              <div class="actions">
+                <button class="mini-btn like-btn" aria-pressed="false">👍 <span>96</span></button>
+                <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="anchor-card" data-cat="开黑" data-key="南风 娱乐开黑 陪玩 气氛 女声 段子">
+          <div class="anchor-cover">
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=640&q=70" alt="娱乐陪玩主播南风在聚会现场玩游戏" loading="lazy" width="640" height="440">
+            <span class="badge hot">人气</span>
+          </div>
+          <div class="anchor-body">
+            <div class="anchor-name">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=70" alt="南风头像" loading="lazy" width="38" height="38">
+              <div><strong>南风</strong><small>娱乐陪玩 · 车队气氛组</small></div>
+            </div>
+            <div class="anchor-tags"><span class="tag">开黑</span><span class="tag">气氛</span><span class="tag">女声</span></div>
+            <p class="anchor-desc">不追胜率，专攻快乐，自带段子和救场能力，五排开黑时能把冷场三秒变成全场笑点。</p>
+            <div class="anchor-foot">
+              <span class="price">¥35<small> /局</small></span>
+              <div class="actions">
+                <button class="mini-btn like-btn" aria-pressed="false">👍 <span>164</span></button>
+                <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="anchor-card" data-cat="教学" data-key="鹿鸣 射击 教学 复盘 陪练 男声">
+          <div class="anchor-cover">
+            <img src="https://images.unsplash.com/photo-1511882150382-421056c89033?auto=format&fit=crop&w=640&q=70" alt="射击类主播陪玩鹿鸣进行对局教学演示" loading="lazy" width="640" height="440">
+            <span class="badge">教学</span>
+          </div>
+          <div class="anchor-body">
+            <div class="anchor-name">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&q=70" alt="鹿鸣头像" loading="lazy" width="38" height="38">
+              <div><strong>鹿鸣</strong><small>射击教学 · 逐局复盘</small></div>
+            </div>
+            <div class="anchor-tags"><span class="tag">教学</span><span class="tag">射击</span><span class="tag">复盘</span></div>
+            <p class="anchor-desc">习惯把每一波团战拆开讲，从走位到预瞄都有具体练习方法，课后会给出一页纸的要点总结。</p>
+            <div class="anchor-foot">
+              <span class="price">¥45<small> /局</small></span>
+              <div class="actions">
+                <button class="mini-btn like-btn" aria-pressed="false">👍 <span>112</span></button>
+                <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="anchor-card" data-cat="语音" data-key="清欢 语音陪玩 点歌 女声 治愈 聊天">
+          <div class="anchor-cover">
+            <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=640&q=70" alt="语音陪玩主播清欢在录音室里点歌开麦" loading="lazy" width="640" height="440">
+            <span class="badge">点歌</span>
+          </div>
+          <div class="anchor-body">
+            <div class="anchor-name">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=70" alt="清欢头像" loading="lazy" width="38" height="38">
+              <div><strong>清欢</strong><small>语音陪玩 · 治愈系</small></div>
+            </div>
+            <div class="anchor-tags"><span class="tag">语音</span><span class="tag">点歌</span><span class="tag">治愈</span></div>
+            <p class="anchor-desc">会唱一些老歌也接新曲点唱，聊天节奏慢，适合情绪低落的夜晚，一句一句把话接住。</p>
+            <div class="anchor-foot">
+              <span class="price">¥32<small> /小时</small></span>
+              <div class="actions">
+                <button class="mini-btn like-btn" aria-pressed="false">👍 <span>87</span></button>
+                <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="anchor-card" data-cat="排位" data-key="陆野 排位 陪玩 上分 车队 男声">
+          <div class="anchor-cover">
+            <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=640&q=70" alt="排位陪玩主播陆野带队开黑实况" loading="lazy" width="640" height="440">
+            <span class="badge">带队</span>
+          </div>
+          <div class="anchor-body">
+            <div class="anchor-name">
+              <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=100&q=70" alt="陆野头像" loading="lazy" width="38" height="38">
+              <div><strong>陆野</strong><small>排位陪玩 · 队长型</small></div>
+            </div>
+            <div class="anchor-tags"><span class="tag">排位</span><span class="tag">车队</span><span class="tag">上分</span></div>
+            <p class="anchor-desc">擅长在逆风局稳住节奏，指令干净不啰嗦，适合单排连败后想找靠谱队友一起爬坑的玩家。</p>
+            <div class="anchor-foot">
+              <span class="price">¥42<small> /局</small></span>
+              <div class="actions">
+                <button class="mini-btn like-btn" aria-pressed="false">👍 <span>143</span></button>
+                <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的主播陪玩，试试换个关键词，例如“排位”“语音”“教学”。</p>
+    </div>
+  </section>
+
+  <!-- FLOW -->
+  <section class="section" id="flow">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">下单流程</span>
+        <h2>四步完成一场主播陪玩预约</h2>
+        <p>整个流程围绕“看得清、找得到、聊得来、有保障”设计，从筛选到评价都在同一页面内完成，不需要反复跳转。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>按标签筛选</h3>
+          <p>选择游戏与场景标签，快速缩小范围。系统会优先展示当前在线、可立即响应的大厅主播陪玩。</p>
+        </div>
+        <div class="step">
+          <h3>试听与咨询</h3>
+          <p>进入主播主页听三十秒样音，查看近期评价与擅长标签，有疑问可在下单前直接向主播提问。</p>
+        </div>
+        <div class="step">
+          <h3>确认档期下单</h3>
+          <p>选择即时的局数或预约时段，确认费用与时长后提交订单，系统在约定时间前十五分钟提醒双方。</p>
+        </div>
+        <div class="step">
+          <h3>开局与评价</h3>
+          <p>连麦进入对局或语音房间，结束后给出星级评价；如有争议，可在四十八小时内发起申诉由客服核验。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STANDARD -->
+  <section class="section" id="standard" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">服务标准</span>
+        <h2>让主播陪玩这件事，变得可预期</h2>
+        <p>陪玩服务的体验差异，往往不在于技术高低，而在于沟通是否顺畅、时间是否守约、遇到问题是否有人处理。我们把这三件事写进了平台规则里。</p>
+        <ul class="check-list">
+          <li><strong>实名与声纹双认证：</strong>所有上架主播陪玩需完成实名信息核验与声纹备案，资料与标签不符可直接举报并下架。</li>
+          <li><strong>十分钟响应承诺：</strong>即时单超过十分钟未接单，系统自动改派并赠送下一单的时长补偿。</li>
+          <li><strong>违规零容忍：</strong>严禁私下交易、诱导充值、泄露隐私等行为，一经核实永久封号并公示处理结果。</li>
+          <li><strong>申诉通道透明：</strong>争议订单由独立客服组复核对局记录与聊天记录，处理结论与依据同步给双方。</li>
+          <li><strong>未成年人保护：</strong>未满十八周岁账号不支持任何付费陪玩服务，语音互动中自动过滤不当内容。</li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1542751110-97427bbecf20?auto=format&fit=crop&w=900&q=70" alt="陪玩平台客服与主播陪玩团队在工位协作处理订单" loading="lazy" width="900" height="675">
+    </div>
+  </section>
+
+  <!-- BAND -->
+  <section class="section" aria-label="平台数据">
+    <div class="wrap">
+      <div class="band">
+        <div><strong>2019</strong><span>平台成立年份</span></div>
+        <div><strong>128 万</strong><span>累计陪玩订单</span></div>
+        <div><strong>4.8 / 5</strong><span>用户平均评分</span></div>
+        <div><strong>72 城</strong><span>语音陪玩覆盖城市</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="section" id="reviews" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">真实评价</span>
+        <h2>玩家怎么说这次主播陪玩</h2>
+        <p>以下评价来自已完成的订单，评价维度包括技术、沟通、守时与整体体验。平台仅展示下单账号的公开昵称。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card review">
+          <p>“之前一直卡在同一个段位，跟着小屿打了三局，他会在每一次死亡后告诉我哪里可以更好，不是单纯带飞，是真的在教。复盘写得比我自己想得细。”</p>
+          <div class="review-author">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=100&q=70" alt="用户果果头像" loading="lazy" width="42" height="42">
+            <div><strong>果果</strong><small>排位陪练 · 五星</small></div>
+          </div>
+        </article>
+        <article class="card review">
+          <p>“加班到很晚，找阿澈连麦聊了半小时，没有刻意找话题，聊完反而轻松了。声线和试听一样，下单前听样音这个设计很省心，不会开盲盒。”</p>
+          <div class="review-author">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=100&q=70" alt="用户阿哲头像" loading="lazy" width="42" height="42">
+            <div><strong>阿哲</strong><small>深夜电台 · 五星</small></div>
+          </div>
+        </article>
+        <article class="card review">
+          <p>“周末和朋友五排点南风，本来只想放松，结果笑到嗓子哑。她会在我们两个人互相甩锅的时候把气氛拉回来，气氛组这个标签不是虚的。”</p>
+          <div class="review-author">
+            <img src="https://images.unsplash.com/photo-1502685104226-ee32379fefbe?auto=format&fit=crop&w=100&q=70" alt="用户林深头像" loading="lazy" width="42" height="42">
+            <div><strong>林深</strong><small>娱乐开黑 · 四星半</small></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于主播陪玩的常见疑问</h2>
+        <p>整理了一些下单前最常被问到的问题，点击标题即可展开查看解答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">主播陪玩下单后多久可以开始服务？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>即时单由在线主播直接接单，平均响应时间在十分钟以内；预约单会按你选择的时间锁定档期，并在开始前十五分钟双向提醒。若主播超时未响应，系统自动改派并补偿下一单时长。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">语音陪玩和游戏主播陪玩有什么区别？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>语音陪玩以连麦聊天、点歌陪伴、深夜电台为主，重点在声音与情绪互动；游戏主播陪玩围绕排位上分、开黑组队与对局教学展开，重点在对局协作与复盘。两者可以叠加，例如先连麦聊一会再开一局。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断一位陪玩主播是否靠谱？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议看三样东西：真实评价里的细节描述、完成单量与复购率、认证标识。标签与自我介绍不一致的主播可以直接跳过，也可以在评论区查看其他玩家的反馈。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">服务不满意可以退款吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>订单结束后四十八小时内可提交申诉，客服会核验对局记录与聊天记录。确属主播责任的情形，平台提供改派或差额退还；恶意骚扰、爽约等行为同样支持全额处理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以在平台外私下联系主播吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>平台不鼓励脱离交易系统私下交易。私下交易无法享受改派、申诉与时长补偿保障，一旦出现纠纷平台难以介入。若主播主动引导站外交易，请及时举报。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="eyebrow" style="background:rgba(255,255,255,.18);color:#fff">预约入口</span>
+          <h2>留下联系方式，为你匹配合适的主播陪玩</h2>
+          <p>填写常用游戏或想聊的话题，客服会在十五分钟内回复，为你推荐三位以上风格不同的在线主播，并提供样音试听。</p>
+        </div>
+        <div>
+          <form class="cta-form" id="joinForm" novalidate>
+            <label for="joinInput" class="sr-only" style="position:absolute;left:-9999px">你的游戏或话题</label>
+            <input type="text" id="joinInput" placeholder="例如：想找一个排位上分的陪练" required>
+            <button type="submit">提交需求</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><span class="mark" aria-hidden="true">星</span>星澜陪玩</div>
+        <p>星澜陪玩是面向游戏与语音场景的主播陪玩平台，致力于让每一次开黑与聊天都有合适的人在场。平台提供实名认证、试听样音、订单申诉与全天客服支持。</p>
+      </div>
+      <div>
+        <h3>服务项目</h3>
+        <ul>
+          <li><a href="#service">排位上分陪练</a></li>
+          <li><a href="#service">语音陪玩连麦</a></li>
+          <li><a href="#service">娱乐开黑组队</a></li>
+          <li><a href="#service">对局教学复盘</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>平台信息</h3>
+        <ul>
+          <li><a href="#anchors">人气主播大厅</a></li>
+          <li><a href="#flow">下单流程说明</a></li>
+          <li><a href="#standard">服务与安全标准</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li><a href="#join">预约主播陪玩</a></li>
+          <li><a href="#reviews">查看真实评价</a></li>
+          <li>客服时间：全天 24 小时</li>
+          <li>邮箱：service@xinglan-peiwan.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 星澜陪玩 主播陪玩平台 · 保留所有权利</span>
+      <span>理性消费 · 拒绝不良引导 · 未成年人禁止使用付费服务</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* active nav highlight */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main-nav a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  });
+  function highlightNav(){
+    var pos = window.scrollY + 140;
+    var current = -1;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) current = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === current);
+    });
+  }
+  window.addEventListener('scroll', highlightNav, {passive:true});
+  window.addEventListener('resize', highlightNav);
+  highlightNav();
+
+  /* back to top */
+  var backTop = document.getElementById('backTop');
+  function toggleBackTop(){
+    backTop.classList.toggle('show', window.scrollY > 480);
+  }
+  window.addEventListener('scroll', toggleBackTop, {passive:true});
+  toggleBackTop();
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* filter chips + search */
+  var grid = document.getElementById('anchorGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.anchor-card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('anchorSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var key = (card.getAttribute('data-key') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchCat = (activeCat === 'all') || (cat === activeCat);
+      var matchQuery = !q || key.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = matchCat && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 120);
+  });
+
+  /* like / save */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('span');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = likeBtn.classList.toggle('liked');
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      toast(liked ? '已点赞这位主播陪玩' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入收藏，下次打开可直接查看' : '已取消收藏');
+      return;
+    }
+  });
+
+  /* FAQ accordion */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    var panel = item.querySelector('.faq-a');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = '0px';
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* join form */
+  var form = document.getElementById('joinForm');
+  var input = document.getElementById('joinInput');
+  var msg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = (input.value || '').trim();
+    if(val.length < 2){
+      msg.textContent = '请填写至少两个字的需求，例如游戏名称或想聊的话题。';
+      input.focus();
+      return;
+    }
+    msg.textContent = '已收到你的需求：' + val + '，客服将在十五分钟内为你匹配主播陪玩。';
+    input.value = '';
+    toast('需求提交成功，请留意后续联系');
+  });
+
+})();
+</script>
+</body>
+</html>
